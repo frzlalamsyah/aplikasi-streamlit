@@ -242,6 +242,16 @@ st.markdown(
         .hero { padding: 25px 22px; }
         .metric-card { min-height: 96px; }
     }
+    .section-subtitle,
+    .metric-label,
+    .metric-note,
+    .info-panel p,
+    .guide-step,
+    .footer,
+    [data-testid="stMetricLabel"] p,
+    [data-testid="stCaptionContainer"],
+    .stApp [data-testid="stCaptionContainer"] {
+        color: #111827 !important;
     </style>
     """,
     unsafe_allow_html=True,
