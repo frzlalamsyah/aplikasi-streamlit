@@ -40,7 +40,7 @@ st.set_page_config(
 ANGGOTA_KELOMPOK = "Kelompok 7"
 ANGGOTA = [
     ("Fitri Oktapia", "241011400580"),
-    ("Muhammad Rizal Alamsyah", "241011401617"),
+    ("Muhammad Afizal Alamsyah", "241011401617"),
     ("Sulistia Ramadhani", "241011400580"),
 ]
 RANDOM_STATE = 42
