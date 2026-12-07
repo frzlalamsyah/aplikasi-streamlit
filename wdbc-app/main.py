@@ -242,12 +242,6 @@ st.markdown(
         .hero { padding: 25px 22px; }
         .metric-card { min-height: 96px; }
     }
-    /* Warna teks utama pada halaman (di luar sidebar dan hero/result-box) */
-    .stApp [data-testid="stMain"] [data-testid="stMarkdownContainer"] p,
-    .stApp [data-testid="stMain"] [data-testid="stMarkdownContainer"] li,
-    .stApp [data-testid="stMain"] [data-testid="stMarkdownContainer"] span {
-        color: #111827 !important;
-    }
     </style>
     """,
     unsafe_allow_html=True,
